@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+langchain
+langchain-groq
+langchain-community
+pydantic
+requests
+python-dotenv
+redis
+Pillow
